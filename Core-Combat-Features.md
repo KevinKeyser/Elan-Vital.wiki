@@ -1,8 +1,8 @@
 The player will hold a weapon in each hand.
 
 The player at the moment can hold:
-A sword and shield
-2 swords
+A sword and shield,
+2 swords,
 2 shields
 
 When a player attacks, there will be a stagger period, in order to prevent a player from wildly slashing all the time.
