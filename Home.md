@@ -2,9 +2,9 @@
 
 Plan of game flow:  
 
-Main menu  
-   -3 buttons: Play, Settings (weapon choice), Exit
-Game
+# Main menu  
+   - 3 buttons: Play, Settings (weapon choice), Exit.  
+# Game
    - Player starts with a psuedo-tutorial that helps them to learn how to play without instructions.
    - Walking straight with analog sticks, then a small rightward facing hallway that teaches them to dash to  
     the right, same for the left so the path will be straight, then a rightward jet, then a small forward walk  
