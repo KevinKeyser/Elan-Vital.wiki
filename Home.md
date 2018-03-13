@@ -7,7 +7,7 @@ Plan of game flow:
 ## Game
    - Player starts with a psuedo-tutorial that helps them to learn how to play without instructions.
    
-   ###Tutorial
+   ### Tutorial
       - Walking straight with analog sticks, then a small rightward facing hallway that teaches them to dash to  
        the right, same for the left so the path will be straight, then a rightward jet, then a small forward walk  
        then a leftward jet. Then a small walk, and some broken boards will be in the way of the door that you have to hit  
